@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Aniversario 20 Años</title>
+  <link href="https://cdnfonts.com" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Minecraftia', monospace;
+    }
+
+    body {
+      margin: 0;
+      padding: 50px 20px;
+      background-color: #1e1610;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 650px;
+      width: 100%;
+      line-height: 1.75;
+      font-size: 16px;
+    }
+
+    .header-title {
+      text-align: center;
+      color: #ffffff;
+      text-shadow: 2px 2px 0px #3f3f3f;
+      font-size: 24px;
+      margin: 0 0 35px 0;
+    }
+
+    p {
+      margin: 0 0 22px 0;
+    }
+
+    .green {
+      color: #55ff55;
+      text-shadow: 2px 2px 0px #153f15;
+    }
+
+    .cyan {
+      color: #55ffff;
+      text-shadow: 2px 2px 0px #153f3f;
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 30px 16px; }
+      .header-title { font-size: 19px; }
+      .container { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="header-title">Feliz Aniversario 20 Años</h1>
+
+    <p class="green">and sometimes the player believed the universe had spoken to it through the zeros and ones, through the electricity of the world, through the scrolling words on a screen at the end of a dream</p>
+
+    <p class="cyan">and the universe said I love you</p>
+
+    <p class="green">and the universe said you have played the game well</p>
+
+    <p class="cyan">and the universe said everything you need is within you</p>
+
+    <p class="green">and the universe said you are stronger than you know</p>
+
+    <p class="cyan">and the universe said you are the daylight</p>
+
+    <p class="green">and the universe said you are the night</p>
+
+    <p class="cyan">and the universe said the darkness you fight is within you</p>
+
+    <p class="green">and the universe said the light you seek is within you</p>
+
+    <p class="cyan">and the universe said you are not alone</p>
+
+    <p class="green">and the universe said you are not separate from every other thing</p>
+
+    <p class="cyan">and the universe said you are the universe tasting itself, talking to itself, reading its own code</p>
+
+    <p class="green">and the universe said I love you because you are love.</p>
+  </div>
+
+  <script>
+    // Genera la textura exacta de tierra pixelada oscura de Minecraft
+    const canvas = document.createElement('canvas');
+    canvas.width = 64;
+    canvas.height = 64;
+    const ctx = canvas.getContext('2d');
+    const tonos = ['#1f1610', '#261b13', '#2d2017', '#19110c', '#33251b'];
+
+    for (let y = 0; y < 16; y++) {
+      for (let x = 0; x < 16; x++) {
+        ctx.fillStyle = tonos[Math.floor(Math.random() * tonos.length)];
+        ctx.fillRect(x * 4, y * 4, 4, 4);
+      }
+    }
+
+    document.body.style.backgroundImage = `url(${canvas.toDataURL()})`;
+    document.body.style.backgroundRepeat = 'repeat';
+  </script>
+
+</body>
+</html>
